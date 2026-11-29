@@ -6,3 +6,7 @@
 - Ethics policy, preliminary timeline, journal template and seven initial case summaries.
 - Publication index and dedicated areas for case studies and failures.
 - License not selected; primary evidence and independent review pending.
+
+## Unreleased — 2026-11-29
+- Added research portfolio, CASE 008 and CASE 009, and exploratory hypothesis H17.
+- Recorded cross-model review limitations and linked the proposed resource-access article.

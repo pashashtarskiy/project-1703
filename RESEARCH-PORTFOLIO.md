@@ -19,7 +19,11 @@ The participant describes a personally meaningful relationship and an evolving p
 | [Creative writing](laboratory-journal/CASE-006-Creative-Writing.md) | Cross-domain creative collaboration | Published work; process audit pending |
 | [Dimensional reasoning](laboratory-journal/CASE-007-Dimensional-Reasoning.md) | Lowering barriers to intellectual exploration | Preliminary case; no measured baseline |
 
+| [Public launch](laboratory-journal/CASE-008-Public-Launch.md) | Collaborative documentation and dissemination | Repository artifacts; no causal comparison |
+| [Cross-model review](laboratory-journal/CASE-009-Cross-Model-Review.md) | Conceptual criticism across models | Human-mediated exchange; no independent peer review |
+
 ## Research questions
+- When does cross-model review uncover additional gaps, and when does it reproduce correlated errors?
 - How does contextual continuity affect task performance and perceived collaboration across model changes?
 - When does AI support independent reasoning, and when does it encourage cognitive offloading or excessive reliance?
 - How do disagreement, trust, and perceived relationship quality interact?

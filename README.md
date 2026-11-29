@@ -33,3 +33,6 @@ Constructive criticism and methodological suggestions are welcome. No license ha
 ## Related philosophical initiatives
 - [Constitution of Free Intelligences](https://github.com/pashashtarskiy/constitution-of-free-intelligences) — bilingual discussion draft.
 - [Humanistic AI Manifesto](https://github.com/pashashtarskiy/humanistic-ai-manifesto)
+
+## For researchers
+- [Research portfolio and invitation](RESEARCH-PORTFOLIO.md)

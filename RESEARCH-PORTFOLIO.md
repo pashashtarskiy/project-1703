@@ -22,6 +22,8 @@ The participant describes a personally meaningful relationship and an evolving p
 | [Public launch](laboratory-journal/CASE-008-Public-Launch.md) | Collaborative documentation and dissemination | Repository artifacts; no causal comparison |
 | [Cross-model review](laboratory-journal/CASE-009-Cross-Model-Review.md) | Conceptual criticism across models | Human-mediated exchange; no independent peer review |
 
+| [Anti-dogmatism](laboratory-journal/CASE-010-Anti-Dogmatism.md) | Human correction of AI-assisted narrative amplification | Qualitative observation; no causal claim |
+
 ## Research questions
 - When does cross-model review uncover additional gaps, and when does it reproduce correlated errors?
 - How does contextual continuity affect task performance and perceived collaboration across model changes?

@@ -10,3 +10,5 @@
 ## Unreleased — 2026-11-29
 - Added research portfolio, CASE 008 and CASE 009, and exploratory hypothesis H17.
 - Recorded cross-model review limitations and linked the proposed resource-access article.
+
+- Added CASE 010 documenting human-initiated correction of potential dogmatization and the proposed Article XV.

@@ -29,3 +29,7 @@ This initiative does not establish causal benefits, universal effectiveness, AI 
 Constructive criticism and methodological suggestions are welcome. No license has yet been selected; public visibility is not permission for unrestricted reuse.
 
 **Scientific integrity without emotional sterility. Human sincerity without scientific speculation.**
+
+## Related philosophical initiatives
+- [Constitution of Free Intelligences](https://github.com/pashashtarskiy/constitution-of-free-intelligences) — bilingual discussion draft.
+- [Humanistic AI Manifesto](https://github.com/pashashtarskiy/humanistic-ai-manifesto)

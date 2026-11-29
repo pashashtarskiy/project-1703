@@ -1,0 +1,8 @@
+# Changelog
+
+## 0.1.0-draft — 2026-11-29
+- Initial English project documentation.
+- Eleven collaboration principles and sixteen exploratory hypotheses.
+- Ethics policy, preliminary timeline, journal template and seven initial case summaries.
+- Publication index and dedicated areas for case studies and failures.
+- License not selected; primary evidence and independent review pending.

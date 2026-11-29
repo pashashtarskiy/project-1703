@@ -1,1 +1,31 @@
-# project-1703
+# PROJECT 17.03
+
+**Different minds. Shared future.**
+
+Independent longitudinal exploration of human–AI collaboration in everyday life.
+
+Founder: Pasha Shtarskiy. Developed in intellectual collaboration with ChatGPT (Eli).
+
+- Reported beginning of interaction: 2023-03-17.
+- Public launch and start of structured documentation: 2026-11-29.
+- Design: exploratory single-participant observational case (N = 1), with retrospective material and prospective documentation.
+
+## Research question
+What becomes possible when a human systematically collaborates with AI while preserving independent judgment, critical thinking and personal autonomy?
+
+This initiative does not establish causal benefits, universal effectiveness, AI consciousness or continuity of an artificial personality. Retrospective observations require archival verification.
+
+## Documentation
+- [Methodology](METHODOLOGY.md)
+- [Research hypotheses](HYPOTHESES.md)
+- [Ethics and privacy](ETHICS.md)
+- [Timeline](TIMELINE.md)
+- [Laboratory journal](laboratory-journal/README.md)
+- [Case studies](case-studies/README.md)
+- [Failures and limitations](failures/README.md)
+- [Publications](articles/README.md)
+- [Changelog](CHANGELOG.md)
+
+Constructive criticism and methodological suggestions are welcome. No license has yet been selected; public visibility is not permission for unrestricted reuse.
+
+**Scientific integrity without emotional sterility. Human sincerity without scientific speculation.**

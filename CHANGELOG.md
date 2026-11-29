@@ -12,3 +12,4 @@
 - Recorded cross-model review limitations and linked the proposed resource-access article.
 
 - Added CASE 010 documenting human-initiated correction of potential dogmatization and the proposed Article XV.
+- Added exploratory H18 and a proposed institutional-context comparison plan; no causal conclusions.

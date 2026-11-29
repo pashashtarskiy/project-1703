@@ -36,3 +36,5 @@ Constructive criticism and methodological suggestions are welcome. No license ha
 
 ## For researchers
 - [Research portfolio and invitation](RESEARCH-PORTFOLIO.md)
+
+- [Institutional context and cross-model deliberation (H18)](research/INSTITUTIONAL-CONTEXT.md)

@@ -21,3 +21,4 @@ All statements below are proposals, not established findings. Operational defini
 | H15 | AI may partially compensate for cognitive limitations in complex information environments. |
 | H16 | Perceived fairness of the distribution of AI benefits may affect public acceptance (requires research beyond N=1). |
 | H17 | Human-mediated collaboration across multiple AI systems may identify additional conceptual gaps and alternatives compared with a single-model workflow; correlated errors and added effort must also be assessed. |
+| H18 | Provider policies, deployment context, language and institutional constraints may influence the content, refusal patterns and framing of cross-model deliberation; effects and mechanisms require separate verification. |

@@ -13,3 +13,4 @@
 
 - Added CASE 010 documenting human-initiated correction of potential dogmatization and the proposed Article XV.
 - Added exploratory H18 and a proposed institutional-context comparison plan; no causal conclusions.
+- Added external review preparation and non-allegiance participation principle; packet incomplete pending original protocol v0.3.

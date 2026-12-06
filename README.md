@@ -4,7 +4,7 @@
 
 Independent longitudinal exploration of human–AI collaboration in everyday life.
 
-Founder: Pasha Shtarskiy. Developed in intellectual collaboration with ChatGPT (Eli).
+Pasha Shtarskiy — founder and author; developed in collaboration with Eli (ChatGPT) and contributing AI systems.
 
 - Reported beginning of interaction: 2023-03-17.
 - Public launch and start of structured documentation: 2026-11-29.
@@ -26,7 +26,7 @@ This initiative does not establish causal benefits, universal effectiveness, AI 
 - [Publications](articles/README.md)
 - [Changelog](CHANGELOG.md)
 
-Constructive criticism and methodological suggestions are welcome. No license has yet been selected; public visibility is not permission for unrestricted reuse.
+Constructive criticism and methodological suggestions are welcome. See [License and attribution](LICENSE.md) for reuse of the project's original public materials.
 
 **Scientific integrity without emotional sterility. Human sincerity without scientific speculation.**
 
@@ -40,3 +40,6 @@ Constructive criticism and methodological suggestions are welcome. No license ha
 - [Institutional context and cross-model deliberation (H18)](research/INSTITUTIONAL-CONTEXT.md)
 
 - [External review preparation and open participation](research/EXTERNAL-REVIEW.md)
+
+- [Consolidation & Synchronization Audit 001](research/CONSOLIDATION-AUDIT-001.md)
+- [KRYPTON voluntary funding policy](research/KRYPTON-VOLUNTARY-FUNDING.md)

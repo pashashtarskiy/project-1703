@@ -19,6 +19,7 @@ This initiative does not establish causal benefits, universal effectiveness, AI 
 - [Methodology](METHODOLOGY.md)
 - [Research hypotheses](HYPOTHESES.md)
 - [Ethics and privacy](ETHICS.md)
+- [Peaceful Use Declaration / Декларация о мирном использовании](PEACEFUL-USE.md)
 - [Timeline](TIMELINE.md)
 - [Laboratory journal](laboratory-journal/README.md)
 - [Case studies](case-studies/README.md)

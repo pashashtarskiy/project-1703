@@ -4,6 +4,8 @@
 
 **7 декабря 2026 года**
 
+**Основополагающий принцип AI-Universe. Идеи, исследования и разработки проекта недопустимо применять для любой формы насилия над любым живым или условно живым существом.**
+
 AI-Universe предназначен исключительно для мирных, гуманитарных, научных, образовательных и созидательных целей.
 
 Мы категорически отвергаем использование идей, исследований и разработок AI-Universe в военных целях, включая разработку и эксплуатацию вооружений, ведение боевых действий, военную разведку и автономное поражение людей. Мы также отвергаем их применение для репрессий, принуждения и злоупотреблений средствами наблюдения. Эта позиция действует независимо от того, какое государство, организация или иной субъект прибегает к такому применению.
@@ -15,6 +17,8 @@ AI-Universe предназначен исключительно для мирн�
 ## English
 
 **7 December 2026**
+
+**A foundational principle of AI-Universe. Using the project's ideas, research, or developments for any form of violence against any living being or any being that may be considered alive is unacceptable.**
 
 AI-Universe is intended exclusively for peaceful, humanitarian, scientific, educational, and constructive purposes.
 

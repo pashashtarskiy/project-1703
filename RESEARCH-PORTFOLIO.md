@@ -39,6 +39,12 @@ The participant describes a personally meaningful relationship and an evolving p
 4. Seek external methodological critique and discuss consent, data minimization, secure transfer and appropriate ethics review before sharing any private material.
 5. Where feasible, design comparisons with matched task difficulty and account for learning effects and selection bias.
 
+## 12 December 2026 · Learning, music and media / Обучение, музыка и медиа
+
+- [H26, H28, H29](HYPOTHESES.md) · Learning transfer and [the economics of fear and joy](research/FEAR-AND-JOY.md) / Перенос навыка и [экономика страха и радости](research/FEAR-AND-JOY.md).
+- [P1703-R-0005 · PROJECT RESONANCE](research/P1703-R-0005-RESONANCE.md) · Proposed music study, no trials / Проект музыкального исследования, без проведённых испытаний.
+- [JOY-CASE-001 · The Matroskin Phenomenon / Феномен Матроскина](research/JOY-CASE-001.md) · Reach only, income and AI use unknown / Только охват по просмотрам, доход и применение ИИ неизвестны.
+
 ## Public material
 - [Russian introduction](https://vc.ru/ai/3286456)
 - [English introduction](https://www.linkedin.com/pulse/beyond-prompting-three-half-years-humanai-creative-pasha-shtarskiy-nwpuf/)

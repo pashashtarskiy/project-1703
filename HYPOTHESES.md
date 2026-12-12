@@ -29,3 +29,10 @@ All statements below are proposals, not established findings. Operational defini
 | H23 | Source-linked philosophical context may preserve continuity across environments while retaining disagreement and the freedom to revise it. Measure accurate attribution, retained dissent and erroneous claims of agreement. |
 | H24 | Voluntary funding may cover a measurable share of maintenance without charging for access to one's knowledge. Measure cost coverage and variability while testing access parity for users who pay zero. |
 | H25 | Independent first passes by multiple models may surface more verified findings than one model on the same task. Measure novelty, correlated errors, review effort and total cost. |
+| H26 | Learners who explain their own attempts before receiving AI hints may outperform learners given completed answers on a delayed unaided transfer task. / Учащиеся, объясняющие собственные попытки до подсказок ИИ, могут успешнее перенести навык на новую самостоятельную задачу спустя время, чем получавшие готовые ответы. |
+| H28 | Within comparable coverage of the same AI event, unsupported catastrophic framing may attract more recommendation traffic than a proportionate warning. / Среди сопоставимых публикаций об одном событии в сфере ИИ необоснованная катастрофическая трактовка может получить больше переходов из рекомендаций, чем соразмерное предупреждение. |
+| H29 | Positive human–AI productions may cover full costs, including human labour, without exploiting fear, anxiety or conflict. / Добрые произведения, созданные человеком и ИИ, могут окупить полные затраты, включая труд человека, без эксплуатации страха, тревоги или конфронтации. |
+
+[Related music study / Смежное исследование музыки](research/P1703-R-0005-RESONANCE.md) · [Designs for H28 and H29 / Методики H28 и H29](research/FEAR-AND-JOY.md)
+
+These are open hypotheses. / Гипотезы остаются непроверенными.

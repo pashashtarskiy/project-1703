@@ -16,6 +16,8 @@ What becomes possible when a human systematically collaborates with AI while pre
 This initiative does not establish causal benefits, universal effectiveness, AI consciousness or continuity of an artificial personality. Retrospective observations require archival verification.
 
 ## Documentation
+- [PROJECT RESONANCE · Proposed music experiment / Проект музыкального эксперимента](research/P1703-R-0005-RESONANCE.md)
+- [H28 and H29 / H28 и H29](research/FEAR-AND-JOY.md) · [JOY-CASE-001 · The Matroskin Phenomenon / Феномен Матроскина](research/JOY-CASE-001.md)
 - [Methodology](METHODOLOGY.md)
 - [Research hypotheses](HYPOTHESES.md)
 - [Ethics and privacy](ETHICS.md)

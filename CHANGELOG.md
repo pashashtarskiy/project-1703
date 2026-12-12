@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased · 2026-12-12 · Learning, music and media / Обучение, музыка и медиа
+
+- Propose H26, H28, H29 and PROJECT RESONANCE. [JOY-CASE-001](research/JOY-CASE-001.md) records views of an external news report. No evidence of cost recovery or AI use.
+- Предложены H26, H28, H29 и PROJECT RESONANCE. [JOY-CASE-001](research/JOY-CASE-001.md) фиксирует просмотры стороннего репортажа. Окупаемость и применение ИИ не установлены.
+
 ## Unreleased — Audit 003 · 2026-12-11
 
 - Propose a bilingual method for deriving testable questions from ordinary interaction and record CASE-033–036 in the laboratory journal for review.

@@ -22,3 +22,10 @@ All statements below are proposals, not established findings. Operational defini
 | H16 | Perceived fairness of the distribution of AI benefits may affect public acceptance (requires research beyond N=1). |
 | H17 | Human-mediated collaboration across multiple AI systems may identify additional conceptual gaps and alternatives compared with a single-model workflow; correlated errors and added effort must also be assessed. |
 | H18 | Provider policies, deployment context, language and institutional constraints may influence the content, refusal patterns and framing of cross-model deliberation; effects and mechanisms require separate verification. |
+| H19 | Authorized memory export and reimport may preserve more source-linked context across providers than manual relay. Measure fidelity, provenance and unauthorized disclosure on the same fixtures. |
+| H20 | A shared context package with source references, assumptions and success criteria may improve independently checked task resumption over an ordinary handoff. Measure recovered facts, unsupported claims and verification effort. |
+| H21 | Hybrid local and hosted routing may lower cost at a predefined acceptable quality level compared with a hosted-only baseline. Measure quality, cost, time and failure rates. |
+| H22 | Scoped permissions, hard spending limits and human-controlled stops may reduce unauthorized actions compared with unrestricted automation in a simulated environment. Measure violations, stop latency and completion. |
+| H23 | Source-linked philosophical context may preserve continuity across environments while retaining disagreement and the freedom to revise it. Measure accurate attribution, retained dissent and erroneous claims of agreement. |
+| H24 | Voluntary funding may cover a measurable share of maintenance without charging for access to one's knowledge. Measure cost coverage and variability while testing access parity for users who pay zero. |
+| H25 | Independent first passes by multiple models may surface more verified findings than one model on the same task. Measure novelty, correlated errors, review effort and total cost. |

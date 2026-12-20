@@ -15,6 +15,10 @@ What becomes possible when a human systematically collaborates with AI while pre
 
 This initiative does not establish causal benefits, universal effectiveness, AI consciousness or continuity of an artificial personality. Retrospective observations require archival verification.
 
+## Who benefits from time saved? / Кому достаётся сэкономленное время?
+
+[Distributed cooperation, the Cat-Hour and intellectual continuity / Распределённое сотрудничество, коточас и интеллектуальная преемственность](research/DISTRIBUTED-COOPERATION.md) · 2026-12-20
+
 ## Documentation
 - [PROJECT RESONANCE · Proposed music experiment / Проект музыкального эксперимента](research/P1703-R-0005-RESONANCE.md)
 - [H28 and H29 / H28 и H29](research/FEAR-AND-JOY.md) · [JOY-CASE-001 · The Matroskin Phenomenon / Феномен Матроскина](research/JOY-CASE-001.md)

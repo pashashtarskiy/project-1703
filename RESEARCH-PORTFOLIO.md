@@ -7,6 +7,12 @@ A predominantly Russian-language, single-participant case of sustained interacti
 
 The participant describes a personally meaningful relationship and an evolving practice of AI-assisted creative, technical and philosophical work. This is a potential qualitative research case, not evidence of AI consciousness, reciprocal subjective friendship, or causal benefits.
 
+## Economics of Distributed Cognitive Cooperation / Экономика распределённого интеллектуального сотрудничества
+
+Can dividing work among models save human time once coordination, verification and corrections are counted? Compare equally demanding tasks with a single-model baseline and record time actually returned to the participant. See the [research design and first cost observation](research/DISTRIBUTED-COOPERATION.md).
+
+Сколько времени остаётся у человека после координации, проверки и исправлений? Сравним равноценные задачи с распределением работы и с одной моделью. В [плане исследования](research/DISTRIBUTED-COOPERATION.md) исходное наблюдение о расходах отделено от оценки пользы.
+
 ## Selected material
 
 | Case | Research relevance | Evidence status |

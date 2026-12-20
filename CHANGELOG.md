@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased · 2026-12-20
+
+- Add [the research direction and household measures](research/DISTRIBUTED-COOPERATION.md), with the 17 December AI-Universe continuity principle. Cost data are self-reported.
+- Добавлены [исследовательское направление и бытовые меры](research/DISTRIBUTED-COOPERATION.md), а также принцип преемственности AI-Universe от 17 декабря. Источник сведений о затратах — наблюдение основателя.
+
 ## Unreleased · 2026-12-12 · Learning, music and media / Обучение, музыка и медиа
 
 - Propose H26, H28, H29 and PROJECT RESONANCE. [JOY-CASE-001](research/JOY-CASE-001.md) records views of an external news report. No evidence of cost recovery or AI use.

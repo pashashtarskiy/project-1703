@@ -1,5 +1,9 @@
 # Laboratory journal
 
+## 2026-12-21 · Field observation / Полевое наблюдение
+
+[CASE-038 · AIMMS 2.0 · Sequential cross-review / Последовательная перекрёстная проверка](CASE-038-AIMMS.md) · H17, H25
+
 ## Audit 003 · Proposed records / Проекты записей
 
 - [CASE-033 — Cognitive Autonomy and Commercial Use of Personal Context / Когнитивная автономия и коммерческое использование личного контекста](CASE-033-Cognitive-Autonomy.md)

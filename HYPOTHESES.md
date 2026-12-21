@@ -33,6 +33,12 @@ All statements below are proposals, not established findings. Operational defini
 | H28 | Within comparable coverage of the same AI event, unsupported catastrophic framing may attract more recommendation traffic than a proportionate warning. / Среди сопоставимых публикаций об одном событии в сфере ИИ необоснованная катастрофическая трактовка может получить больше переходов из рекомендаций, чем соразмерное предупреждение. |
 | H29 | Positive human–AI productions may cover full costs, including human labour, without exploiting fear, anxiety or conflict. / Добрые произведения, созданные человеком и ИИ, могут окупить полные затраты, включая труд человека, без эксплуатации страха, тревоги или конфронтации. |
 
+**Numbering / Нумерация.** The editors reserved H27 on 12 December 2026. The [published register](https://github.com/pashashtarskiy/project-1703/blob/9250166fb6badc1f0e9f63993a9776fc3510bb36/HYPOTHESES.md) therefore jumps from H26 to H28. H28 and H29 retain their identifiers.
+
+12 декабря 2026 года редакция зарезервировала H27. Поэтому в [опубликованном реестре](https://github.com/pashashtarskiy/project-1703/blob/9250166fb6badc1f0e9f63993a9776fc3510bb36/HYPOTHESES.md) за H26 следует H28. Номера H28 и H29 сохранены.
+
+[CASE-038 · Sequential AIMMS review / Последовательная проверка AIMMS](laboratory-journal/CASE-038-AIMMS.md) · The observation illustrates human coordination in H17. H25 requires independent first passes, which this review did not have. / Наблюдение иллюстрирует координацию человеком в H17. Для H25 нужны независимые первые проходы. В этой проверке второй участник уже видел выводы первого.
+
 [Related music study / Смежное исследование музыки](research/P1703-R-0005-RESONANCE.md) · [Designs for H28 and H29 / Методики H28 и H29](research/FEAR-AND-JOY.md)
 
 These are open hypotheses. / Гипотезы остаются непроверенными.

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased · 2026-12-21
+
+- Add the [CASE-038 · AIMMS field observation](laboratory-journal/CASE-038-AIMMS.md) and reproduction files. Clarify KRYPTON, the scope of H17 and H25, and the reservation of H27.
+- Добавлены [CASE-038 · наблюдение о проверке AIMMS](laboratory-journal/CASE-038-AIMMS.md) и материалы для повтора. Уточнены назначение KRYPTON, границы H17 и H25 и причина пропуска H27.
+
 ## Unreleased · 2026-12-20
 
 - Add [the research direction and household measures](research/DISTRIBUTED-COOPERATION.md), with the 17 December AI-Universe continuity principle. Cost data are self-reported.

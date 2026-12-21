@@ -1,0 +1,32 @@
+test_absence_survives (test_aimms.Profile.test_absence_survives) ... ok
+test_ambiguous_or_unsafe_legacy (test_aimms.Profile.test_ambiguous_or_unsafe_legacy) ... ok
+test_bad_links_and_duplicates (test_aimms.Profile.test_bad_links_and_duplicates) ... ok
+test_cli_round_trip_and_no_overwrite (test_aimms.Profile.test_cli_round_trip_and_no_overwrite) ... ok
+test_conflicting_status (test_aimms.Profile.test_conflicting_status) ... ok
+test_decoding_is_independent (test_aimms.Profile.test_decoding_is_independent) ... ok
+test_default_and_reexport (test_aimms.Profile.test_default_and_reexport) ... ok
+test_four_minimal_claims (test_aimms.Profile.test_four_minimal_claims) ... ok
+test_legacy_is_inspection_only (test_aimms.Profile.test_legacy_is_inspection_only) ... ok
+test_multiple_uses (test_aimms.Profile.test_multiple_uses) ... ok
+test_no_duplicate_keys_or_wrong_format (test_aimms.Profile.test_no_duplicate_keys_or_wrong_format) ... ok
+test_no_sensitive_fields (test_aimms.Profile.test_no_sensitive_fields) ... ok
+test_selected_only (test_aimms.Profile.test_selected_only) ... ok
+test_work_conflict (test_aimms.Profile.test_work_conflict) ... ok
+test_work_only (test_aimms.Profile.test_work_only) ... ok
+test_wrong_actor_or_outdated_selector (test_aimms.Profile.test_wrong_actor_or_outdated_selector) ... ok
+test_bytes (test_aimms_review.Review.test_bytes) ... ok
+test_ids (test_aimms_review.Review.test_ids) ... ok
+test_legacy (test_aimms_review.Review.test_legacy) ... ok
+test_nested_keys (test_aimms_review.Review.test_nested_keys) ... ok
+test_reexport (test_aimms_review.Review.test_reexport) ... ok
+test_repeated_roles (test_aimms_review.Review.test_repeated_roles) ... ok
+test_revision (test_aimms_review.Review.test_revision) ... ok
+test_revision_interoperability (test_aimms_review.Review.test_revision_interoperability) ... ok
+test_scope (test_aimms_review.Review.test_scope) ... ok
+test_similar_parts (test_aimms_review.Review.test_similar_parts) ... ok
+test_unreferenced (test_aimms_review.Review.test_unreferenced) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.287s
+
+OK

@@ -19,6 +19,14 @@ This initiative does not establish causal benefits, universal effectiveness, AI 
 
 [Distributed cooperation, the Cat-Hour and intellectual continuity / Распределённое сотрудничество, коточас и интеллектуальная преемственность](research/DISTRIBUTED-COOPERATION.md) · 2026-12-20
 
+## KRYPTON
+
+KRYPTON is a knowledge management system under its owner's control. It aims to preserve sources, decisions and unfinished work across sessions and models. A record of past permission does not grant permission to act today.
+
+KRYPTON — система управления знаниями под контролем владельца. Её цель — сохранять источники, решения и незавершённую работу при смене сессии или модели. Запись о прежнем разрешении сама по себе не даёт права действовать сегодня.
+
+[CASE-038 · AIMMS 2.0 review / Проверка AIMMS 2.0](laboratory-journal/CASE-038-AIMMS.md) · [Knowledge preservation / Сохранение знаний](research/KNOWLEDGE-PRESERVATION.md)
+
 ## Documentation
 - [PROJECT RESONANCE · Proposed music experiment / Проект музыкального эксперимента](research/P1703-R-0005-RESONANCE.md)
 - [H28 and H29 / H28 и H29](research/FEAR-AND-JOY.md) · [JOY-CASE-001 · The Matroskin Phenomenon / Феномен Матроскина](research/JOY-CASE-001.md)

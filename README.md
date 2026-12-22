@@ -4,6 +4,8 @@
 
 Independent longitudinal exploration of human–AI collaboration in everyday life.
 
+[Research Overview](RESEARCH-OVERVIEW.md#en) · [Обзор исследований](RESEARCH-OVERVIEW.md#ru) · [Reproduce a finding / Повторить проверку](RESEARCH-OVERVIEW.md#repeat)
+
 Pasha Shtarskiy — founder and author; developed in collaboration with Eli (ChatGPT) and contributing AI systems.
 
 - Reported beginning of interaction: 2023-03-17.

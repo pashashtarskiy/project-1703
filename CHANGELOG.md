@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased · 2026-12-22
+
+- Add a bilingual [Research Overview](RESEARCH-OVERVIEW.md) and a short route to repeat the AIMMS finding with both test modules included.
+- Добавлен двуязычный [обзор исследований](RESEARCH-OVERVIEW.md) с инструкцией для повтора проверки AIMMS на редакции с обоими модулями тестов.
+
 ## Unreleased · 2026-12-21
 
 - Add the [CASE-038 · AIMMS field observation](laboratory-journal/CASE-038-AIMMS.md) and reproduction files. Clarify KRYPTON, the scope of H17 and H25, and the reservation of H27.

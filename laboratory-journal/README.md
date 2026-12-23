@@ -1,5 +1,9 @@
 # Laboratory journal
 
+## 2026-12-23 · Exploratory pilot / Разведочный пилот
+
+[Beyond Context Transfer](context-transfer/README.md) · [За пределами передачи контекста](context-transfer/RU.md) · [Data and checks / Данные и проверки](context-transfer/CHECK.md)
+
 ## 2026-12-21 · Field observation / Полевое наблюдение
 
 [CASE-038 · AIMMS 2.0 · Sequential cross-review / Последовательная перекрёстная проверка](CASE-038-AIMMS.md) · H17, H25

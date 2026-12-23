@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased · 2026-12-23
+
+- Add the [context transfer pilot](laboratory-journal/context-transfer/README.md), a numerical summary, a verification script and follow-up designs.
+- Добавлены [пилот по передаче контекста](laboratory-journal/context-transfer/RU.md), числовая сводка, скрипт проверки и планы следующих опытов.
+
 ## Unreleased · 2026-12-22
 
 - Add a bilingual [Research Overview](RESEARCH-OVERVIEW.md) and a short route to repeat the AIMMS finding with both test modules included.

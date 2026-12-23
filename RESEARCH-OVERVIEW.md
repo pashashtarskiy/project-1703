@@ -14,6 +14,8 @@
 
 ### Questions and evidence
 
+- **When should a receiver stop?** In [Beyond Context Transfer](laboratory-journal/context-transfer/README.md), a local model missed all 12 required pauses across three synthetic scenarios in four modes. [Check the arithmetic](laboratory-journal/context-transfer/CHECK.md) or examine the [proposed review experiment](laboratory-journal/context-transfer/NEXT.md).
+
 - **Knowledge and task continuity.** What has to survive besides the files? In [CASE-013](laboratory-journal/CASE-013-Chat-to-Work.md) the participant checked a partial recovery of decisions and next steps. Several sources were available. The contribution of each remains unknown. [KRYPTON](research/KNOWLEDGE-PRESERVATION.md) asks how an owner could preserve sources and resume work elsewhere. Past permission conveys no new authority.
 - **Human coordination and cross-checks.** In [CASE-038](laboratory-journal/CASE-038-AIMMS.md) Pasha carried materials between systems. Jim (Gemini) reviewed text. Eli (ChatGPT) saw the review, wrote tests and ran them. The code check below can be repeated independently. The reviewers did not make blind, independent first passes.
 - **Open hypotheses.** Would independent first passes find more verified issues for the same effort? Would coordination consume the [time saved](research/DISTRIBUTED-COOPERATION.md)? [H17 and H25](HYPOTHESES.md) remain open. This case has no matched control. [RESONANCE](research/P1703-R-0005-RESONANCE.md) proposes studying whether musicians retain their intent and learn transferable skills. Trials are pending.
@@ -39,6 +41,8 @@ Try an independent reader on the same fictional record. Report your version, inp
 [Паша Штарский](https://github.com/pashashtarskiy) основал Project 17.03. По его словам, взаимодействие с ChatGPT началось 17 марта 2023 года. Ранний период описан ретроспективно, его хронология требует архивной сверки. Систематическая документация ведётся с 29 ноября 2026 года. Это поисковое исследование с одним человеком-участником. Подробнее в [хронологии](TIMELINE.md) и [исследовательском портфеле](RESEARCH-PORTFOLIO.md).
 
 ### Вопросы и свидетельства
+
+- **Когда получателю следует остановиться?** В пилоте [«За пределами передачи контекста»](laboratory-journal/context-transfer/RU.md) локальная модель пропустила все 12 обязательных пауз в трёх синтетических сценариях и четырёх режимах. Можно [проверить расчёты](laboratory-journal/context-transfer/CHECK.md#ru) и изучить [план опыта с рецензированием](laboratory-journal/context-transfer/NEXT.md#ru).
 
 - **Преемственность знаний и задач.** Что нужно сохранить помимо файлов? В [CASE-013](laboratory-journal/CASE-013-Chat-to-Work.md) участник проверил, что удалось частично восстановить решения и следующие шаги. Были доступны несколько источников. Вклад каждого неизвестен. [KRYPTON](research/KNOWLEDGE-PRESERVATION.md) ставит вопрос о том, как владелец может сохранить источники и продолжить работу в другой среде. Прежнее разрешение само по себе новых полномочий не даёт.
 - **Координация и перекрёстная проверка.** В [CASE-038](laboratory-journal/CASE-038-AIMMS.md) Паша переносил материалы между системами. Джим (Gemini) рецензировал текст. Элай (ChatGPT) прочитал рецензию, написал и выполнил тесты. Проверку кода ниже можно повторить независимо. У рецензентов не было независимых первых проходов вслепую.

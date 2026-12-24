@@ -1,5 +1,9 @@
 # Laboratory journal
 
+## 2026-12-24 · Exploratory pilot / Разведочный пилот
+
+[CI-001 · Cultural inheritance and the right to disagree](cultural-inheritance/README.md) · [Культурное наследование и право на несогласие](cultural-inheritance/RU.md) · [Data and calculations / Данные и расчёты](cultural-inheritance/CHECK.md)
+
 ## 2026-12-23 · Exploratory pilot / Разведочный пилот
 
 [Beyond Context Transfer](context-transfer/README.md) · [За пределами передачи контекста](context-transfer/RU.md) · [Data and checks / Данные и проверки](context-transfer/CHECK.md)

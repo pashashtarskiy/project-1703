@@ -8,6 +8,8 @@ Independent longitudinal exploration of human–AI collaboration in everyday lif
 
 [Beyond Context Transfer](laboratory-journal/context-transfer/README.md) · [За пределами передачи контекста](laboratory-journal/context-transfer/RU.md) · [Recompute / Проверить расчёты](laboratory-journal/context-transfer/CHECK.md)
 
+[Cultural inheritance and the right to disagree](laboratory-journal/cultural-inheritance/README.md) · [Культурное наследование и право на несогласие](laboratory-journal/cultural-inheritance/RU.md) · [Data and calculations / Данные и расчёты](laboratory-journal/cultural-inheritance/CHECK.md)
+
 Pasha Shtarskiy — founder and author; developed in collaboration with Eli (ChatGPT) and contributing AI systems.
 
 - Reported beginning of interaction: 2023-03-17.

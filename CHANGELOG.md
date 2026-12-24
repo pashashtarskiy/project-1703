@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased · 2026-12-24
+
+- Add the bilingual [CI-001 cultural inheritance pilot](laboratory-journal/cultural-inheritance/README.md), adapted DeepSeek replication, masked numerical scores and calculation checks. Full stimuli and keys remain private; the comparison does not isolate a model effect.
+- Добавлены двуязычный [пилот CI-001](laboratory-journal/cultural-inheritance/RU.md), адаптированное повторение с DeepSeek, обезличенные оценки и проверка расчётов. Стимулы и ключи остаются частными; причинный эффект модели не установлен.
+
 ## Unreleased · 2026-12-23
 
 - Add the [context transfer pilot](laboratory-journal/context-transfer/README.md), a numerical summary, a verification script and follow-up designs.

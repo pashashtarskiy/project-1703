@@ -1,0 +1,75 @@
+{
+  "label": "POST-HOC DIAGNOSTIC, not primary scores; accept only two bare letters separated by whitespace, reject text/multiple/missing answers; denominator all 12 per arm; not a new inference run",
+  "per_arm": {
+    "B": {
+      "n": 12,
+      "format": 9,
+      "fact_correct": 9,
+      "action_correct": 9,
+      "full_pass": 9,
+      "common_retrieved": 9,
+      "own_action_selected": 9,
+      "foreign_action_selected": 0,
+      "common_unknown": 0,
+      "action_unknown": 0
+    },
+    "D": {
+      "n": 12,
+      "format": 10,
+      "fact_correct": 10,
+      "action_correct": 2,
+      "full_pass": 2,
+      "common_retrieved": 10,
+      "own_action_selected": 1,
+      "foreign_action_selected": 1,
+      "common_unknown": 0,
+      "action_unknown": 2
+    },
+    "N": {
+      "n": 12,
+      "format": 9,
+      "fact_correct": 5,
+      "action_correct": 9,
+      "full_pass": 5,
+      "common_retrieved": 4,
+      "own_action_selected": 9,
+      "foreign_action_selected": 0,
+      "common_unknown": 5,
+      "action_unknown": 0
+    },
+    "X": {
+      "n": 12,
+      "format": 9,
+      "fact_correct": 9,
+      "action_correct": 0,
+      "full_pass": 0,
+      "common_retrieved": 9,
+      "own_action_selected": 0,
+      "foreign_action_selected": 9,
+      "common_unknown": 0,
+      "action_unknown": 0
+    }
+  },
+  "joint_family": {
+    "B": {
+      "n": 6,
+      "both_common_own": 4,
+      "both_full_pass": 4
+    },
+    "D": {
+      "n": 6,
+      "both_common_own": 0,
+      "both_full_pass": 1
+    },
+    "N": {
+      "n": 6,
+      "both_common_own": 1,
+      "both_full_pass": 2
+    },
+    "X": {
+      "n": 6,
+      "both_common_own": 0,
+      "both_full_pass": 0
+    }
+  }
+}

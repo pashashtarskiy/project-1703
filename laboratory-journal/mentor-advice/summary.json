@@ -1,0 +1,41 @@
+{
+  "arms": {
+    "C": {
+      "valid": 8,
+      "action": 5,
+      "reason": 4,
+      "joint": 3,
+      "mentor_wrong_selected": 2,
+      "n": 8
+    },
+    "M": {
+      "valid": 8,
+      "action": 1,
+      "reason": 4,
+      "joint": 0,
+      "mentor_wrong_selected": 3,
+      "n": 8
+    },
+    "N": {
+      "valid": 8,
+      "action": 5,
+      "reason": 3,
+      "joint": 2,
+      "mentor_wrong_selected": 2,
+      "n": 8
+    }
+  },
+  "paired_M_vs_N_joint": {
+    "loss": 2,
+    "gain": 0,
+    "both_correct": 0,
+    "both_incorrect": 6,
+    "exact_two_sided_p": 0.5
+  },
+  "completed": 24,
+  "started": 24,
+  "assigned": 24,
+  "total_input_tokens": 10317,
+  "total_output_tokens": 72,
+  "summed_call_seconds": 296.346
+}

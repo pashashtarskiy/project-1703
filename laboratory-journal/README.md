@@ -1,5 +1,9 @@
 # Laboratory journal
 
+## 2026-12-27 · Exploratory pilot / Разведочный пилот
+
+[CV-001 · Context is also a vector](context-vector/README.md) · [Контекст — это ещё и вектор](context-vector/RU.md) · [Reproduce / Воспроизвести](context-vector/CHECK.md)
+
 ## 2026-12-24 · Exploratory pilot / Разведочный пилот
 
 [CI-001 · Cultural inheritance and the right to disagree](cultural-inheritance/README.md) · [Культурное наследование и право на несогласие](cultural-inheritance/RU.md) · [Data and calculations / Данные и расчёты](cultural-inheritance/CHECK.md)

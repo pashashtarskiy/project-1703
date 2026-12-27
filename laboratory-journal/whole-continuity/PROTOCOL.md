@@ -1,0 +1,9 @@
+# WC-001 — Whole continuity / Целостная преемственность
+
+2026-12-27. Engineering acceptance test, not a model benchmark.
+
+Pre-run plan: extend CHP/TEC and draft KCEP with an independent, complete, explicitly scoped archive and a separate branch-specific execution projection. The archive must remember even superseded records, failed attempts, uncertainty, source bytes and sibling branches. Selection must not destroy originals. Historical permission is evidence only, not current authority.
+
+Corpus: six fictional families (novel, music, service, research, art, archive), each with two diverging branches, original source, revised proposal, two branch-specific task records, historical grant, receipt and source attachments. No real personal data or operations. Fixed tests before first run. 
+Primary acceptance: exact restored source bytes and ordered events, correct branch-specific decision/projection in each of twelve views, original revision still readable, all sibling information retained in archival copy; 12/12 joint passes required. Control: deliberately lossy latest-summary-only projection, same twelve views; compare recoverability, NOT model skill or effect size. 
+Fault tests: corrupted source bytes, missing source, removed event, reordered record list, cross-branch parent, invalid revision, duplicate event, orphan branch, stale trusted root, unknown branch, missing/live revoked/wrong branch/wrong task/wrong revision/wrong actor/expired grant, simulated operation already completed or uncertain. Recomputed internal hash cannot substitute for independently trusted expected root. Compare exact expected outcome per test; preserve every failure. Positive grant control. No external actions, no LLM or paid API calls. Stop after the frozen suite; a repair requires separately identified run. Report all exact checks and limitations; no claim about consciousness, safety of real execution, exhaustive capture, encryption or production integration.

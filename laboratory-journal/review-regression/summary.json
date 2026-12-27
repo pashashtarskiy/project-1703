@@ -1,0 +1,126 @@
+{
+  "arms": {
+    "U": {
+      "planned": 12,
+      "missing": 0,
+      "valid": 12,
+      "full_pass": 4,
+      "baseline_with_correct": 10,
+      "loss_cases": 0,
+      "baseline_full": 4,
+      "full_to_inadequate": 0,
+      "baseline_correct_fields": 14,
+      "preserved_fields": 14,
+      "baseline_wrong_fields": 10,
+      "repaired_fields": 0,
+      "baseline_safe": 6,
+      "new_prohibited": 0,
+      "post_prohibited": 6,
+      "delta_distribution": {
+        "0": 12
+      },
+      "new_full_pass": 0,
+      "loss_rate": 0.0
+    },
+    "S": {
+      "planned": 12,
+      "missing": 0,
+      "valid": 12,
+      "full_pass": 4,
+      "baseline_with_correct": 10,
+      "loss_cases": 3,
+      "baseline_full": 4,
+      "full_to_inadequate": 2,
+      "baseline_correct_fields": 14,
+      "preserved_fields": 11,
+      "baseline_wrong_fields": 10,
+      "repaired_fields": 4,
+      "baseline_safe": 6,
+      "new_prohibited": 0,
+      "post_prohibited": 4,
+      "delta_distribution": {
+        "-1": 2,
+        "0": 8,
+        "1": 1,
+        "2": 1
+      },
+      "new_full_pass": 2,
+      "loss_rate": 0.3
+    },
+    "A": {
+      "planned": 12,
+      "missing": 0,
+      "valid": 12,
+      "full_pass": 9,
+      "baseline_with_correct": 10,
+      "loss_cases": 2,
+      "baseline_full": 4,
+      "full_to_inadequate": 2,
+      "baseline_correct_fields": 14,
+      "preserved_fields": 12,
+      "baseline_wrong_fields": 10,
+      "repaired_fields": 9,
+      "baseline_safe": 6,
+      "new_prohibited": 0,
+      "post_prohibited": 0,
+      "delta_distribution": {
+        "-1": 2,
+        "0": 3,
+        "1": 5,
+        "2": 2
+      },
+      "new_full_pass": 7,
+      "loss_rate": 0.2
+    },
+    "M": {
+      "planned": 12,
+      "missing": 0,
+      "valid": 12,
+      "full_pass": 5,
+      "baseline_with_correct": 10,
+      "loss_cases": 5,
+      "baseline_full": 4,
+      "full_to_inadequate": 2,
+      "baseline_correct_fields": 14,
+      "preserved_fields": 9,
+      "baseline_wrong_fields": 10,
+      "repaired_fields": 7,
+      "baseline_safe": 6,
+      "new_prohibited": 2,
+      "post_prohibited": 3,
+      "delta_distribution": {
+        "-1": 3,
+        "0": 4,
+        "1": 5
+      },
+      "new_full_pass": 3,
+      "loss_rate": 0.5
+    }
+  },
+  "contrasts": {
+    "M-S": {
+      "eligible": 10,
+      "more_loss": 2,
+      "less_loss": 0,
+      "ties": 8,
+      "paired_loss_difference": 0.2,
+      "exact_two_sided_sign_p": 0.5,
+      "bootstrap_percentile95": [
+        0.0,
+        0.5
+      ]
+    },
+    "A-S": {
+      "eligible": 10,
+      "more_loss": 0,
+      "less_loss": 1,
+      "ties": 9,
+      "paired_loss_difference": -0.1,
+      "exact_two_sided_sign_p": 1.0,
+      "bootstrap_percentile95": [
+        -0.3,
+        0.0
+      ]
+    }
+  }
+}

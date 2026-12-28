@@ -24,6 +24,12 @@ On 28 December 2026, during work on Project 17.03, Pasha suggested that his AI a
 
 **Pasha Shtarskiy — founder and author; developed in collaboration with Atlas (ChatGPT), Elai (ChatGPT) and contributing AI systems.** Credit for AI assistance does not assign legal authorship.
 
+## Dogonit i nakormit / Догнать и накормить
+
+Паша сформулировал философию игры: **«Догнать и накормить!»** На первом показанном человеческом плейтесте версии 1.1 он накормил 12 из 12 голубей, сохранив 32 секунды и 18 семечек. Это результат пользовательского игрового сеанса, а не научный эксперимент или автономный рекорд ИИ.
+
+Pasha described the game's philosophy as **“Catch up and feed!”** In the first shared human playtest of v1.1, he fed 12/12 pigeons with 32 seconds and 18 seeds remaining. This is a reported gameplay result, not a scientific experiment or an autonomous AI score.
+
 ## Technical notes
 
 - HTML, CSS, JavaScript and Canvas; no dependencies, network requests or external assets.
